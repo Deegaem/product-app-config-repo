@@ -1,0 +1,4 @@
+productApi:
+  image:
+    repository: deegaem/product-api
+    tag: "1"
