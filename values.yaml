@@ -1,4 +1,4 @@
 productApi:
   image:
     repository: deegaem/product-api
-    tag: "1"
+    tag: "1.2.12"
