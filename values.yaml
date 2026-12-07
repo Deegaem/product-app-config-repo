@@ -1,4 +1,4 @@
 productApi:
   image:
     repository: deegaem/product-api
-    tag: "19"
+    tag: "20"
